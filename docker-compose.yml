@@ -1,0 +1,53 @@
+services:
+  agenda_postgres:
+    image: postgres:16-alpine
+    container_name: agenda_postgres
+    environment:
+      POSTGRES_DB: AgendaDb
+      POSTGRES_USER: sa
+      POSTGRES_PASSWORD: YourStrongPassword123!
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - agenda_network
+
+  agenda_rabbitmq:
+    image: rabbitmq:3-management-alpine
+    container_name: agenda_rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+    networks:
+      - agenda_network
+
+  agenda_prometheus:
+    image: prom/prometheus:latest
+    container_name: agenda_prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    networks:
+      - agenda_network
+
+  agenda_grafana:
+    image: grafana/grafana:latest
+    container_name: agenda_grafana
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+    networks:
+      - agenda_network
+
+volumes:
+  postgres_data:
+
+networks:
+  agenda_network:
+    driver: bridge

@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Frontend/">
+    <File Path="agenda-ui/package.json" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+    <File Path="prometheus.yml" />
+  </Folder>
+  <Project Path="Agenda.Api/Agenda.Api.csproj" />
+  <Project Path="Agenda.Application.UnitTests/Agenda.Application.UnitTests.csproj" Id="ff8f0883-35cd-4142-b460-aff67ee5d22a" />
+  <Project Path="Agenda.Application/Agenda.Application.csproj" Id="a5c3d555-dda6-42c4-a74d-2a6811f984a2" />
+  <Project Path="Agenda.Domain/Agenda.Domain.csproj" Id="754688dd-dbea-4ea1-abd6-1d7951df5469" />
+  <Project Path="Agenda.Infrastructure/Agenda.Infrastructure.csproj" Id="7d229848-8442-49fc-a13e-b735e175144e" />
+  <Project Path="Agenda.Worker/Agenda.Worker.csproj" />
+</Solution>

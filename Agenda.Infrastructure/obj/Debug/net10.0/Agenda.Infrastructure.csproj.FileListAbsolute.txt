@@ -1,0 +1,17 @@
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\bin\Debug\net10.0\Agenda.Infrastructure.deps.json
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\bin\Debug\net10.0\Agenda.Infrastructure.dll
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\bin\Debug\net10.0\Agenda.Infrastructure.pdb
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\bin\Debug\net10.0\Agenda.Application.dll
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\bin\Debug\net10.0\Agenda.Domain.dll
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\bin\Debug\net10.0\Agenda.Application.pdb
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\bin\Debug\net10.0\Agenda.Domain.pdb
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\obj\Debug\net10.0\Agenda.Infrastructure.csproj.AssemblyReference.cache
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\obj\Debug\net10.0\Agenda.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\obj\Debug\net10.0\Agenda.Infrastructure.AssemblyInfoInputs.cache
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\obj\Debug\net10.0\Agenda.Infrastructure.AssemblyInfo.cs
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\obj\Debug\net10.0\Agenda.Infrastructure.csproj.CoreCompileInputs.cache
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\obj\Debug\net10.0\Agenda.I.E000719E.Up2Date
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\obj\Debug\net10.0\Agenda.Infrastructure.dll
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\obj\Debug\net10.0\refint\Agenda.Infrastructure.dll
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\obj\Debug\net10.0\Agenda.Infrastructure.pdb
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Infrastructure\obj\Debug\net10.0\ref\Agenda.Infrastructure.dll

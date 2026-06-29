@@ -1,0 +1,11 @@
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\bin\Debug\net10.0\Agenda.Domain.deps.json
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\bin\Debug\net10.0\Agenda.Domain.dll
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\bin\Debug\net10.0\Agenda.Domain.pdb
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\obj\Debug\net10.0\Agenda.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\obj\Debug\net10.0\Agenda.Domain.AssemblyInfoInputs.cache
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\obj\Debug\net10.0\Agenda.Domain.AssemblyInfo.cs
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\obj\Debug\net10.0\Agenda.Domain.csproj.CoreCompileInputs.cache
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\obj\Debug\net10.0\Agenda.Domain.dll
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\obj\Debug\net10.0\refint\Agenda.Domain.dll
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\obj\Debug\net10.0\Agenda.Domain.pdb
+C:\ProiectAgenda\AgendaEnterprise\Agenda.Domain\obj\Debug\net10.0\ref\Agenda.Domain.dll

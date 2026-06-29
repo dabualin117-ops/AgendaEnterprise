@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Agenda.Api\\Agenda.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Agenda.Worker\\Agenda.Worker.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

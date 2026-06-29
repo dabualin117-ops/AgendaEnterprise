@@ -1,0 +1,27 @@
+<div class="form-container">
+  <h2>Adaugă Contact Nou</h2>
+  
+  <form (ngSubmit)="onSubmit()" #f="ngForm">
+    <div class="form-group">
+      <label>Prenume:</label>
+      <input type="text" [(ngModel)]="contactData.firstName" name="firstName" required #firstName="ngModel">
+    </div>
+
+    <div class="form-group">
+      <label>Nume:</label>
+      <input type="text" [(ngModel)]="contactData.lastName" name="lastName" required>
+    </div>
+
+    <div class="form-group">
+      <label>Număr Telefon:</label>
+      <input type="text" [(ngModel)]="contactData.phoneNumber" name="phoneNumber" required>
+    </div>
+
+    <div class="form-group">
+      <label>Adresă Email:</label>
+      <input type="email" [(ngModel)]="contactData.email" name="email" required email>
+    </div>
+
+    <button type="submit" [disabled]="!f.valid">Salvează în Agendă</button>
+  </form>
+</div>

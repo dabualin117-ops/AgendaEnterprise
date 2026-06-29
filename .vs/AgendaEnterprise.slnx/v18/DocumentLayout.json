@@ -1,0 +1,567 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ProiectAgenda\\AgendaEnterprise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.worker\\consumers\\eventcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|solutionrelative:agenda.worker\\consumers\\eventcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|solutionrelative:agenda.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|solutionrelative:agenda.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|solutionrelative:agenda.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.api\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|solutionrelative:agenda.api\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.api\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|solutionrelative:agenda.api\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|solutionrelative:agenda.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|solutionrelative:agenda.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C3D555-DDA6-42C4-A74D-2A6811F984A2}|Agenda.Application\\Agenda.Application.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.application\\contacts\\commands\\createcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C3D555-DDA6-42C4-A74D-2A6811F984A2}|Agenda.Application\\Agenda.Application.csproj|solutionrelative:agenda.application\\contacts\\commands\\createcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D229848-8442-49FC-A13E-B735E175144E}|Agenda.Infrastructure\\Agenda.Infrastructure.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D229848-8442-49FC-A13E-B735E175144E}|Agenda.Infrastructure\\Agenda.Infrastructure.csproj|solutionrelative:agenda.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF8F0883-35CD-4142-B460-AFF67EE5D22A}|Agenda.Application.UnitTests\\Agenda.Application.UnitTests.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.application.unittests\\agenda.application.unittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF8F0883-35CD-4142-B460-AFF67EE5D22A}|Agenda.Application.UnitTests\\Agenda.Application.UnitTests.csproj|solutionrelative:agenda.application.unittests\\agenda.application.unittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF8F0883-35CD-4142-B460-AFF67EE5D22A}|Agenda.Application.UnitTests\\Agenda.Application.UnitTests.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.application.unittests\\contactdomaintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF8F0883-35CD-4142-B460-AFF67EE5D22A}|Agenda.Application.UnitTests\\Agenda.Application.UnitTests.csproj|solutionrelative:agenda.application.unittests\\contactdomaintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{754688DD-DBEA-4EA1-ABD6-1D7951DF5469}|Agenda.Domain\\Agenda.Domain.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.domain\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{754688DD-DBEA-4EA1-ABD6-1D7951DF5469}|Agenda.Domain\\Agenda.Domain.csproj|solutionrelative:agenda.domain\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C3D555-DDA6-42C4-A74D-2A6811F984A2}|Agenda.Application\\Agenda.Application.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.application\\events\\commands\\createevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C3D555-DDA6-42C4-A74D-2A6811F984A2}|Agenda.Application\\Agenda.Application.csproj|solutionrelative:agenda.application\\events\\commands\\createevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{754688DD-DBEA-4EA1-ABD6-1D7951DF5469}|Agenda.Domain\\Agenda.Domain.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.domain\\agendaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{754688DD-DBEA-4EA1-ABD6-1D7951DF5469}|Agenda.Domain\\Agenda.Domain.csproj|solutionrelative:agenda.domain\\agendaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.worker\\models\\agendaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|solutionrelative:agenda.worker\\models\\agendaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D229848-8442-49FC-A13E-B735E175144E}|Agenda.Infrastructure\\Agenda.Infrastructure.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.infrastructure\\agenda.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7D229848-8442-49FC-A13E-B735E175144E}|Agenda.Infrastructure\\Agenda.Infrastructure.csproj|solutionrelative:agenda.infrastructure\\agenda.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C3D555-DDA6-42C4-A74D-2A6811F984A2}|Agenda.Application\\Agenda.Application.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.application\\common\\messages\\eventcreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C3D555-DDA6-42C4-A74D-2A6811F984A2}|Agenda.Application\\Agenda.Application.csproj|solutionrelative:agenda.application\\common\\messages\\eventcreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.api\\controllers\\queries\\getalleventsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|solutionrelative:agenda.api\\controllers\\queries\\getalleventsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.worker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|solutionrelative:agenda.worker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.worker\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|solutionrelative:agenda.worker\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.worker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{83A96374-AE56-EB86-32C1-923FB2031250}|Agenda.Worker\\Agenda.Worker.csproj|solutionrelative:agenda.worker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C3D555-DDA6-42C4-A74D-2A6811F984A2}|Agenda.Application\\Agenda.Application.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.application\\agenda.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A5C3D555-DDA6-42C4-A74D-2A6811F984A2}|Agenda.Application\\Agenda.Application.csproj|solutionrelative:agenda.application\\agenda.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D229848-8442-49FC-A13E-B735E175144E}|Agenda.Infrastructure\\Agenda.Infrastructure.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D229848-8442-49FC-A13E-B735E175144E}|Agenda.Infrastructure\\Agenda.Infrastructure.csproj|solutionrelative:agenda.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.api\\agenda.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|solutionrelative:agenda.api\\agenda.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C3D555-DDA6-42C4-A74D-2A6811F984A2}|Agenda.Application\\Agenda.Application.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.application\\common\\interfaces\\iappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C3D555-DDA6-42C4-A74D-2A6811F984A2}|Agenda.Application\\Agenda.Application.csproj|solutionrelative:agenda.application\\common\\interfaces\\iappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|C:\\ProiectAgenda\\AgendaEnterprise\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Persistence\\Migrations\\20260614103006_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Agenda.Infrastructure\\Persistence\\Migrations\\20260614103006_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE609670-85B9-0D16-FB54-ED063D5D8A6D}|Frontend{CE609670-85B9-0D16-FB54-ED063D5D8A6D}|C:\\ProiectAgenda\\AgendaEnterprise\\agenda-ui\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CE609670-85B9-0D16-FB54-ED063D5D8A6D}|Frontend{CE609670-85B9-0D16-FB54-ED063D5D8A6D}|solutionrelative:agenda-ui\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|solutionrelative:agenda.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|C:\\ProiectAgenda\\AgendaEnterprise\\prometheus.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:prometheus.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.api\\contracts\\eventcreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9D1C69-9590-CFCD-D9AD-D1B63E041F47}|Agenda.Api\\Agenda.Api.csproj|solutionrelative:agenda.api\\contracts\\eventcreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D229848-8442-49FC-A13E-B735E175144E}|Agenda.Infrastructure\\Agenda.Infrastructure.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.infrastructure\\persistence\\migrations\\20260614103710_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D229848-8442-49FC-A13E-B735E175144E}|Agenda.Infrastructure\\Agenda.Infrastructure.csproj|solutionrelative:agenda.infrastructure\\persistence\\migrations\\20260614103710_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D229848-8442-49FC-A13E-B735E175144E}|Agenda.Infrastructure\\Agenda.Infrastructure.csproj|c:\\proiectagenda\\agendaenterprise\\agenda.infrastructure\\persistence\\migrations\\20260619164837_addeventdatetoevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D229848-8442-49FC-A13E-B735E175144E}|Agenda.Infrastructure\\Agenda.Infrastructure.csproj|solutionrelative:agenda.infrastructure\\persistence\\migrations\\20260619164837_addeventdatetoevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Agenda.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Agenda.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:09:23.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Agenda.Api\\Program.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Program.cs",
+              "RelativeToolTip": "Agenda.Api\\Program.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAowGwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T10:06:44.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Agenda.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "Agenda.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T09:53:16.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Agenda.Api\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Agenda.Api\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:36:47.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\Program.cs",
+              "RelativeDocumentMoniker": "Agenda.Worker\\Program.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\Program.cs",
+              "RelativeToolTip": "Agenda.Worker\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowDMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:54:46.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\Consumers\\EventCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "Agenda.Worker\\Consumers\\EventCreatedConsumer.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\Consumers\\EventCreatedConsumer.cs",
+              "RelativeToolTip": "Agenda.Worker\\Consumers\\EventCreatedConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:53:47.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContactsController.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Controllers\\ContactsController.cs",
+              "RelativeDocumentMoniker": "Agenda.Api\\Controllers\\ContactsController.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Controllers\\ContactsController.cs",
+              "RelativeToolTip": "Agenda.Api\\Controllers\\ContactsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:15:35.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "Agenda.Api\\Controllers\\EventsController.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "Agenda.Api\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:19:19.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateContact.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application\\Contacts\\Commands\\CreateContact.cs",
+              "RelativeDocumentMoniker": "Agenda.Application\\Contacts\\Commands\\CreateContact.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application\\Contacts\\Commands\\CreateContact.cs",
+              "RelativeToolTip": "Agenda.Application\\Contacts\\Commands\\CreateContact.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T08:42:17.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EventCreatedEvent.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application\\Common\\Messages\\EventCreatedEvent.cs",
+              "RelativeDocumentMoniker": "Agenda.Application\\Common\\Messages\\EventCreatedEvent.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application\\Common\\Messages\\EventCreatedEvent.cs",
+              "RelativeToolTip": "Agenda.Application\\Common\\Messages\\EventCreatedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T09:30:24.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Domain\\Contact.cs",
+              "RelativeDocumentMoniker": "Agenda.Domain\\Contact.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Domain\\Contact.cs",
+              "RelativeToolTip": "Agenda.Domain\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T08:28:56.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateEvent.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application\\Events\\Commands\\CreateEvent.cs",
+              "RelativeDocumentMoniker": "Agenda.Application\\Events\\Commands\\CreateEvent.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application\\Events\\Commands\\CreateEvent.cs",
+              "RelativeToolTip": "Agenda.Application\\Events\\Commands\\CreateEvent.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T09:34:27.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Agenda.Api\\appsettings.json",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\appsettings.json",
+              "RelativeToolTip": "Agenda.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-07T09:58:55.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Agenda.Application.UnitTests.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application.UnitTests\\Agenda.Application.UnitTests.cs",
+              "RelativeDocumentMoniker": "Agenda.Application.UnitTests\\Agenda.Application.UnitTests.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application.UnitTests\\Agenda.Application.UnitTests.cs",
+              "RelativeToolTip": "Agenda.Application.UnitTests\\Agenda.Application.UnitTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T19:28:40.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContactDomainTests.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application.UnitTests\\ContactDomainTests.cs",
+              "RelativeDocumentMoniker": "Agenda.Application.UnitTests\\ContactDomainTests.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application.UnitTests\\ContactDomainTests.cs",
+              "RelativeToolTip": "Agenda.Application.UnitTests\\ContactDomainTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T19:57:40.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AgendaEvent.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Domain\\AgendaEvent.cs",
+              "RelativeDocumentMoniker": "Agenda.Domain\\AgendaEvent.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Domain\\AgendaEvent.cs",
+              "RelativeToolTip": "Agenda.Domain\\AgendaEvent.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T09:26:58.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AgendaEvent.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\Models\\AgendaEvent.cs",
+              "RelativeDocumentMoniker": "Agenda.Worker\\Models\\AgendaEvent.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\Models\\AgendaEvent.cs",
+              "RelativeToolTip": "Agenda.Worker\\Models\\AgendaEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:22:47.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260619164837_AddEventDateToEvents.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Persistence\\Migrations\\20260619164837_AddEventDateToEvents.cs",
+              "RelativeDocumentMoniker": "Agenda.Infrastructure\\Persistence\\Migrations\\20260619164837_AddEventDateToEvents.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Persistence\\Migrations\\20260619164837_AddEventDateToEvents.cs",
+              "RelativeToolTip": "Agenda.Infrastructure\\Persistence\\Migrations\\20260619164837_AddEventDateToEvents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T16:48:37.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Agenda.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Agenda.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Agenda.Infrastructure\\Agenda.Infrastructure.csproj",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Agenda.Infrastructure.csproj",
+              "RelativeToolTip": "Agenda.Infrastructure\\Agenda.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-14T09:50:45.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Agenda.Worker\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Agenda.Worker\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:23:08.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetAllEventsQuery.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Controllers\\Queries\\GetAllEventsQuery.cs",
+              "RelativeDocumentMoniker": "Agenda.Api\\Controllers\\Queries\\GetAllEventsQuery.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Controllers\\Queries\\GetAllEventsQuery.cs",
+              "RelativeToolTip": "Agenda.Api\\Controllers\\Queries\\GetAllEventsQuery.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:44:08.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\appsettings.json",
+              "RelativeDocumentMoniker": "Agenda.Worker\\appsettings.json",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\appsettings.json",
+              "RelativeToolTip": "Agenda.Worker\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-07T12:16:33.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\Worker.cs",
+              "RelativeDocumentMoniker": "Agenda.Worker\\Worker.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Worker\\Worker.cs",
+              "RelativeToolTip": "Agenda.Worker\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:19:27.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Agenda.Application.csproj",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application\\Agenda.Application.csproj",
+              "RelativeDocumentMoniker": "Agenda.Application\\Agenda.Application.csproj",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application\\Agenda.Application.csproj",
+              "RelativeToolTip": "Agenda.Application\\Agenda.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-14T08:40:12.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IAppDbContext.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application\\Common\\Interfaces\\IAppDbContext.cs",
+              "RelativeDocumentMoniker": "Agenda.Application\\Common\\Interfaces\\IAppDbContext.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Application\\Common\\Interfaces\\IAppDbContext.cs",
+              "RelativeToolTip": "Agenda.Application\\Common\\Interfaces\\IAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T10:20:17.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-06-07T09:39:13.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Agenda.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Agenda.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:09:43.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Agenda.Api.csproj",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Agenda.Api.csproj",
+              "RelativeDocumentMoniker": "Agenda.Api\\Agenda.Api.csproj",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Agenda.Api.csproj",
+              "RelativeToolTip": "Agenda.Api\\Agenda.Api.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-07T09:55:02.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20260614103710_InitialCreate.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Persistence\\Migrations\\20260614103710_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Agenda.Infrastructure\\Persistence\\Migrations\\20260614103710_InitialCreate.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Persistence\\Migrations\\20260614103710_InitialCreate.cs",
+              "RelativeToolTip": "Agenda.Infrastructure\\Persistence\\Migrations\\20260614103710_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T10:37:10.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260614103006_InitialCreate.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Persistence\\Migrations\\20260614103006_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Agenda.Infrastructure\\Persistence\\Migrations\\20260614103006_InitialCreate.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Infrastructure\\Persistence\\Migrations\\20260614103006_InitialCreate.cs",
+              "RelativeToolTip": "Agenda.Infrastructure\\Persistence\\Migrations\\20260614103006_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T10:30:07.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\agenda-ui\\package.json",
+              "RelativeDocumentMoniker": "agenda-ui\\package.json",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\agenda-ui\\package.json",
+              "RelativeToolTip": "agenda-ui\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-13T19:01:16.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EventCreatedEvent.cs",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Contracts\\EventCreatedEvent.cs",
+              "RelativeDocumentMoniker": "Agenda.Api\\Contracts\\EventCreatedEvent.cs",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Contracts\\EventCreatedEvent.cs",
+              "RelativeToolTip": "Agenda.Api\\Contracts\\EventCreatedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:39:40.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Agenda.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\Agenda.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Agenda.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-11T12:18:37.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "prometheus.yml",
+              "DocumentMoniker": "C:\\ProiectAgenda\\AgendaEnterprise\\prometheus.yml",
+              "RelativeDocumentMoniker": "prometheus.yml",
+              "ToolTip": "C:\\ProiectAgenda\\AgendaEnterprise\\prometheus.yml",
+              "RelativeToolTip": "prometheus.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-06-09T18:15:58.521Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

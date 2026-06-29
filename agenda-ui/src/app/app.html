@@ -1,0 +1,50 @@
+<div style="max-width: 800px; margin: 40px auto; font-family: Arial, sans-serif; padding: 0 20px;">
+  
+  <h1 style="text-align: center; color: #333;">Agendă Enterprise — .NET + Angular</h1>
+  <hr style="border: 1px solid #eee; margin-bottom: 30px;">
+
+  <div style="background: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 40px;">
+    <h3>Adaugă Eveniment Nou</h3>
+    <form (ngSubmit)="onSubmit()">
+      <div style="margin-bottom: 15px;">
+        <label style="display:block; margin-bottom: 5px; font-weight: bold;">Titlu:</label>
+        <input type="text" [(ngModel)]="newEvent.title" name="title" required style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+      </div>
+      
+      <div style="margin-bottom: 15px;">
+        <label style="display:block; margin-bottom: 5px; font-weight: bold;">Descriere:</label>
+        <textarea [(ngModel)]="newEvent.description" name="description" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;"></textarea>
+      </div>
+
+      <div style="margin-bottom: 15px;">
+        <label style="display:block; margin-bottom: 5px; font-weight: bold;">URL Imagine (pentru OCR):</label>
+        <input type="text" [(ngModel)]="newEvent.imageUrl" name="imageUrl" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+      </div>
+
+      <button type="submit" style="background: #007bff; color: white; border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer; font-size: 16px;">
+        Trimite în Sistem
+      </button>
+    </form>
+  </div>
+
+  <div>
+    <h3>Evenimente salvate în sistem</h3>
+    <div *ngIf="events.length === 0" style="color: #777; font-style: italic;">Niciun eveniment găsit. Adaugă unul mai sus!</div>
+    
+    <div *ngFor="let ev of events" style="border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; border-radius: 6px; background: white;">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <strong style="font-size: 18px; color: #007bff;">{{ ev.title }}</strong>
+        <span [style.background]="ev.status === 'Processed' ? '#28a745' : '#ffc107'" 
+              style="color: white; padding: 3px 8px; border-radius: 12px; font-size: 12px; font-weight: bold;">
+          {{ ev.status }}
+        </span>
+      </div>
+      <p style="color: #555; margin: 10px 0;">{{ ev.description }}</p>
+      
+      <div *ngIf="ev.ocrExtractedText" style="background: #e9ecef; padding: 10px; border-radius: 4px; font-size: 13px; color: #495057; border-left: 4px solid #17a2b8; margin-top: 10px;">
+        <strong>Rezultat OCR Worker:</strong> {{ ev.ocrExtractedText }}
+      </div>
+    </div>
+  </div>
+
+</div>
